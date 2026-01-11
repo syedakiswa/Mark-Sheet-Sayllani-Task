@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Student Mark Sheet </h1>
+
+        <label>Urdu:</label>
+        <input type="number" id="urdu" min="0" max="100" placeholder="0-100">
+        <br>
+        <label>English:</label>
+        <input type="number" id="english" min="0" max="100" placeholder="0-100">
+        <br>
+        <label>Math:</label>
+        <input type="number" id="math" min="0" max="100" placeholder="0-100">
+        <br>
+        <label>Science:</label>
+        <input type="number" id="science" min="0" max="100" placeholder="0-100">
+        <br>
+
+
+        <button onclick="generateMarkSheet()">Generate Result</button>
+        <div id="result">
+
+        </div>
+    </div>
+
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

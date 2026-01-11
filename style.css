@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: fantasy;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+
+/* Main Card */
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+
+/* Heading */
+
+h1 {
+    color: black;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+
+/* Label */
+
+label {
+    font-weight: bold;
+    color: #555;
+    display: block;
+    margin-bottom: 10px;
+}
+
+
+/* Inputs */
+
+input {
+    width: 100%;
+    max-width: 80px;
+    padding: 12px;
+    font-size: 18px;
+    text-align: center;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+
+/* Button */
+
+button {
+    width: 100%;
+    max-width: 300px;
+    margin-top: 20px;
+    padding: 14px;
+    font-size: 20px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+/* Result box */
+
+#result {
+    margin-top: 25px;
+    padding: 20px;
+    font-size: 22px;
+    border-radius: 12px;
+    min-height: 80px;
+    background: #f3f3f3;
+}
+
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 25px;
+    }
+    h1 {
+        font-size: 24px;
+    }
+    input {
+        font-size: 16px;
+        max-width: 100%;
+    }
+    button {
+        font-size: 18px;
+    }
+    #result {
+        font-size: 18px;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 22px;
+    }
+    .container {
+        border-radius: 12px;
+    }
+    button {
+        padding: 12px;
+    }
+}
